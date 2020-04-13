@@ -15,8 +15,8 @@ Disabled building of the following packages under ExternalCode and installed loc
 
 Updated the following:
 
-* antimony 
-* clapack (submodule)
+* [antimony 2.8](https://sourceforge.net/projects/antimony)
+* [clapack](https://github.com/openmeeg/clapack) (added as a submodule)
 
 Upgraded the following dependencies:
 
@@ -25,5 +25,5 @@ Upgraded the following dependencies:
 
 Added the following:
 
-*munkei-cmake repository for automatic git versioning
+* [munkei-cmake](https://github.com/Munkei/munkei-cmake) submodule for automatic git versioning
 
