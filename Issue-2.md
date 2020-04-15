@@ -16,7 +16,7 @@ Disabled building of the following packages under ExternalCode and installed loc
 Updated the following:
 
 * [antimony 2.8](https://sourceforge.net/projects/antimony)
-* [clapack](https://github.com/openmeeg/clapack) (added as a submodule)
+* [clapack](https://github.com/openmeeg/clapack) (deleted lapack and added this as a submodule)
 
 Upgraded the following dependencies:
 
